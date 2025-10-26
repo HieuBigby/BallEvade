@@ -1,1 +1,17 @@
-# BallEvade
+# Ball Evade
+Ball Evade is a hyper-casual game where your goal is to dodge the obstacles and survive as long as you can! 🎯
+Tap to move left and right, Can you keep the ball alive and beat your high score? 💥⚡
+
+## Screenshots
+<p align="middle">
+  <img src="Assets/Screenshots/Screenshot_1.png" width="300" />
+  <img src="Assets/Screenshots/Screenshot_2.png" width="300" />
+</p>
+
+## Download
+- [:sparkles: Download from Itch.io](https://hieubigby.itch.io/ball-evade)
+
+## Credits
+- [Original Project](https://github.com/zerefgd/DotRescue)
+- Game Engine: [Unity](https://unity3d.com/)
+- Thanks to all of the game development community for their awesome help.
